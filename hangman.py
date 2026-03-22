@@ -8,20 +8,20 @@ words = [
     'hosted', 'laptop', 'layout', 'memory', 'mobile', 'output', 'python', 'router', 'server', 'widget'
 ]
 
-hangman_stages = ["""
+hangman_stages = [r"""
    +---+
    O   |
-  /|\\  |
-  / \\  |
-      ===""", '''
+  /|\  |
+  / \  |
+      ===""", r'''
    +---+
    O   |
-  /|\\  |
+  /|\  |
   /    |
-      ===''', '''
+      ===''', r'''
    +---+
    O   |
-  /|\\  |
+  /|\  |
        |
       ===''', '''
    +---+
